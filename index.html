@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Recomeço da Zu: desafio de 21 dias, uma missão por dia</title>
+<meta name="description" content="Guia em PDF com 21 missões de 5 a 20 minutos para criar hábitos leves, no seu ritmo. Pagamento por Pix ou cartão e acesso imediato.">
+<meta name="theme-color" content="#3B2A4F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Recomeço da Zu: 21 dias, uma missão por dia">
+<meta property="og:description" content="Um guia de hábitos e atitude para acordar o corpo, a cabeça e a vida.">
+<!-- Para a prévia em redes sociais, coloque aqui a URL completa de uma imagem 1200x630 (capa do PDF):
+<meta property="og:image" content="https://SEU-SITE.com/capa.jpg"> -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💜%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#3B2A4F; --lav:#B9A6E3; --lav-l:#EFE9FA; --pink:#F6C9DD; --pink-l:#FDEEF4;
+  --mint:#BFE8DC; --mint-l:#E9F7F2; --cream:#FBF8FF; --text:#2D2438; --muted:#675E78;
+  --font:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);font-size:1rem;line-height:1.7;color:var(--text);background:var(--cream);
+  padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+img,svg{max-width:100%}
+a{color:var(--plum)}
+.wrap{width:min(1040px,100% - 40px);margin-inline:auto}
+.narrow{width:min(720px,100% - 40px);margin-inline:auto}
+section{padding:64px 0}
+h1,h2,h3{font-weight:700;line-height:1.18;color:var(--plum);margin:0 0 .6em;letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,4vw,2.25rem)}
+h3{font-size:1.2rem}
+p{margin:0 0 1em}
+.btn{display:inline-block;background:var(--pink);color:var(--plum);font-weight:700;font-size:1.05rem;text-decoration:none;
+  padding:16px 30px;border-radius:999px;border:2px solid var(--plum);transition:transform .15s,background .15s}
+.btn:hover{background:#fff;transform:translateY(-2px)}
+.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+.btn.on-dark{border-color:var(--pink)}
+.price-old{text-decoration:line-through;color:var(--muted);font-weight:400}
+
+/* hero */
+.hero{position:relative;background:var(--plum);color:var(--cream);padding:72px 0 80px;overflow:hidden}
+.hero h1{color:#fff;font-size:clamp(2.2rem,7vw,4rem);max-width:13ch}
+.hero .sub{font-size:1.15rem;max-width:34em;color:#E7DDF6;font-weight:400}
+.hero .facts{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;color:var(--lav);font-size:.92rem}
+.hero .wrap{position:relative;z-index:1}
+.hair{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.9}
+.hair path{fill:none;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.6s ease-out forwards}
+.hair path:nth-child(2){animation-delay:.15s}.hair path:nth-child(3){animation-delay:.3s}
+.hair path:nth-child(4){animation-delay:.45s}.hair path:nth-child(5){animation-delay:.6s}
+.hair path:nth-child(6){animation-delay:.75s}.hair path:nth-child(7){animation-delay:.9s}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.hair path{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}.btn{transition:none}}
+
+/* listas */
+.mirror ul{list-style:none;padding:0;margin:0}
+.mirror li{padding:14px 0 14px 18px;border-left:4px solid var(--lav);margin-bottom:12px;background:var(--lav-l)}
+.mirror li:nth-child(even){border-color:var(--pink);background:var(--pink-l)}
+.lead{font-size:1.2rem;font-weight:500;color:var(--plum)}
+
+/* semanas */
+.weeks{display:grid;grid-template-columns:repeat(3,1fr)}
+.weeks>div{padding:32px 26px}
+.weeks .w1{background:var(--lav)}.weeks .w2{background:var(--pink)}.weeks .w3{background:var(--mint)}
+.weeks small{display:block;font-weight:500;color:var(--plum);opacity:.8;margin-bottom:4px}
+.weeks ul{margin:12px 0 0;padding-left:1.1em}
+.weeks li{margin-bottom:4px}
+.weeks p{margin:0}
+
+/* recebe */
+.gets{display:grid;grid-template-columns:1fr 1fr;gap:6px 36px;list-style:none;padding:0;margin:0 0 24px}
+.gets li{position:relative;padding:8px 0 8px 34px;border-bottom:1px solid #E4DAF3}
+.gets li::before{content:"";position:absolute;left:6px;top:15px;width:8px;height:15px;border:solid var(--plum);border-width:0 3px 3px 0;transform:rotate(40deg) scale(.8)}
+.bonus{background:var(--mint-l);border-left:4px solid var(--mint);padding:14px 18px}
+
+/* para quem */
+.who{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.who h3{margin-bottom:.4em}
+.who ul{margin:0;padding-left:1.1em}
+.who .no{padding-left:24px;border-left:4px solid var(--pink)}
+.who .yes{padding-left:24px;border-left:4px solid var(--mint)}
+.note{font-size:.92rem;color:var(--muted);margin-top:22px}
+
+/* passos */
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 22px 58px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;
+  background:var(--lav);color:var(--plum);font-weight:700;display:grid;place-items:center}
+
+/* Zu */
+.zu{background:var(--lav-l)}
+.zu blockquote{margin:22px 0 0;padding-left:20px;border-left:4px solid var(--lav);font-style:italic;color:var(--plum)}
+
+/* preço */
+.buy{background:var(--plum);color:var(--cream);text-align:center}
+.buy h2{color:#fff}
+.buy .big{font-size:clamp(3rem,10vw,4.5rem);font-weight:700;line-height:1;color:var(--pink);margin:10px 0}
+.buy .big small{font-size:1.4rem;font-weight:500;margin-right:6px}
+.buy p{color:#E7DDF6}
+.buy .price-old{color:#BDB1D0}
+.guarantee{max-width:560px;margin:34px auto 0;padding-top:24px;border-top:1px solid #5A4770;font-size:.95rem}
+
+/* faq */
+details{border-bottom:1px solid #DDD1EE;padding:4px 0}
+summary{cursor:pointer;font-weight:500;padding:14px 28px 14px 0;color:var(--plum);list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:1.5rem;color:var(--lav)}
+details[open] summary::after{content:"\2212"}
+details p{padding-bottom:12px;color:var(--text)}
+
+.final{text-align:center;background:var(--pink-l)}
+.final p.lead{max-width:24em;margin:0 auto 24px;font-size:1.5rem;font-weight:700}
+
+footer{background:#2A1D3A;color:#CFC4E0;padding:40px 0 20px;font-size:.82rem;line-height:1.6}
+footer a{color:#CFC4E0}
+footer p{margin-bottom:.8em}
+
+/* barra fixa mobile */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--plum);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));
+  display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar span{color:#fff;font-weight:500;font-size:.95rem;line-height:1.25}
+.bar b{display:block;color:var(--pink);font-size:1.15rem}
+.bar .btn{padding:12px 20px;font-size:.95rem;border-color:var(--pink)}
+
+@media (max-width:760px){
+  section{padding:48px 0}
+  .weeks,.who,.gets{grid-template-columns:1fr}
+  .hero{padding:56px 0 64px}
+}
+@media (min-width:761px){body{padding-bottom:0}.bar{display:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="hair" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path d="M520-20C440 160 600 300 470 460S560 700 500 820" stroke="#B9A6E3" stroke-width="3"/>
+    <path d="M560-20C480 180 640 320 510 480S600 720 540 820" stroke="#F6C9DD" stroke-width="2.5"/>
+    <path d="M470-20C390 150 540 310 420 470S510 710 450 820" stroke="#BFE8DC" stroke-width="2"/>
+    <path d="M600-20C520 200 680 340 550 500S640 740 580 820" stroke="#D9D6E2" stroke-width="3"/>
+    <path d="M420-20C340 140 490 300 380 450S460 700 410 820" stroke="#B9A6E3" stroke-width="1.5"/>
+    <path d="M640-20C560 210 720 350 590 510S680 750 620 820" stroke="#F6C9DD" stroke-width="1.5"/>
+    <path d="M380-20C300 160 450 290 340 440S420 690 370 820" stroke="#FFFFFF" stroke-width="1" opacity=".6"/>
+  </svg>
+  <div class="wrap">
+    <h1>Recomeço da Zu: 21 dias, uma missão por dia</h1>
+    <p class="sub">Um guia de hábitos e atitude para acordar o corpo, a cabeça e a vida. De 5 a 20 minutos por dia, no seu ritmo, com o humor (e o cuidado) da Zu.</p>
+    <p><a class="btn on-dark" data-cta href="#comprar">Quero começar meu recomeço</a></p>
+    <ul class="facts">
+      <li>PDF com 22 páginas</li>
+      <li>Acesso imediato</li>
+      <li>Pix ou cartão</li>
+      <li>Garantia de 7 dias</li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="mirror">
+  <div class="narrow">
+    <h2>Você se reconhece aqui?</h2>
+    <ul>
+      <li>Passou a vida cuidando de todo mundo e quase nunca perguntou o que <em>você</em> quer.</li>
+      <li>Tem vontade de mudar, mas toda mudança parece grande demais.</li>
+      <li>Já começou mil “vidas novas” e desistiu na segunda semana.</li>
+      <li>Sente que “já passou da hora” de recomeçar.</li>
+    </ul>
+    <p class="lead" style="margin-top:28px">Recomeçar não tem prazo de validade. E não precisa ser grande: precisa ser pequeno e repetido.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>O que é o Recomeço da Zu</h2>
+    <p style="max-width:42em">Um PDF para imprimir ou preencher no celular e no tablet, com 21 missões simples, uma por dia, divididas em três semanas. Cada dia traz a missão, os passos, uma dica debochada da Zu, espaço para anotar e uma caixinha de “feito”.</p>
+  </div>
+  <div class="weeks" style="margin-top:28px">
+    <div class="w1"><small>Semana 1</small><h3>Acordar o corpo</h3>
+      <ul><li>Água sempre à vista</li><li>Caminhada de 10 minutos</li><li>Alongamento suave</li><li>Ritual de sono e respiração</li></ul></div>
+    <div class="w2"><small>Semana 2</small><h3>Acordar a cabeça</h3>
+      <ul><li>Dez minutos de curiosidade</li><li>A mensagem corajosa</li><li>O “não” adiado</li><li>Carta para a menina que você foi</li></ul></div>
+    <div class="w3"><small>Semana 3</small><h3>Acordar a vida</h3>
+      <ul><li>Um detalhe novo no visual</li><li>Rolê novo e uma música dançada</li><li>Conversa entre gerações</li><li>O primeiro passo no seu “ainda vou”</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>O que você recebe</h2>
+    <ul class="gets">
+      <li>21 missões diárias de 5 a 20 minutos</li>
+      <li>Termômetro do Recomeço (Dia 1 e Dia 21)</li>
+      <li>Mapa de 21 dias para pintar</li>
+      <li>2 check-ins semanais</li>
+      <li>Certificado de Recomeço para imprimir</li>
+      <li>Plano dos próximos 30 dias</li>
+    </ul>
+    <div class="bonus"><strong>Bônus incluídos:</strong> Frases da Zu para guardar, a lista do “ainda vou” e o Meu mês de hábitos (30 dias).</div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="who">
+      <div class="yes">
+        <h3>Para quem é</h3>
+        <ul>
+          <li>Quem quer criar hábitos mais leves, sem cobrança.</li>
+          <li>Quem tem 40, 50, 60, 70 anos ou mais e quer recomeçar do seu jeito.</li>
+          <li>Quem gosta de humor, atitude e missões pequenas e possíveis.</li>
+        </ul>
+      </div>
+      <div class="no">
+        <h3>Para quem não é</h3>
+        <ul>
+          <li>Quem procura tratamento, dieta ou programa de emagrecimento.</li>
+          <li>Quem quer resultado estético ou de saúde garantido.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Este guia é de hábitos, inspiração e autocuidado. Ele não substitui consulta, diagnóstico ou tratamento por profissionais de saúde.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="narrow">
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li><strong>Pague e receba na hora.</strong> Depois da confirmação, o PDF chega por e-mail ou no link de download.</li>
+      <li><strong>Preencha o Termômetro do Recomeço.</strong> Leva uns 15 minutos e mostra de onde você parte.</li>
+      <li><strong>Faça uma missão por dia, no seu ritmo.</strong> Perdeu um dia? Retome de onde parou.</li>
+      <li><strong>No Dia 21, compare e comemore.</strong> Refaça o termômetro, imprima o certificado e escolha seus próximos passos.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="zu">
+  <div class="narrow">
+    <h2>Quem é a Zu</h2>
+    <p>Dona Zulmira, a Zu, tem 70 anos e é uma <strong>personagem criada com inteligência artificial</strong>. Eu aviso isso desde o primeiro vídeo e continuo avisando aqui.</p>
+    <p>A história dela, de uma viúva que recomeçou aos 65, é ficção. As missões do guia foram pensadas para serem simples, seguras e úteis para qualquer pessoa.</p>
+    <blockquote>Ninguém está olhando tanto quanto você imagina. E quem estiver, que olhe.</blockquote>
+  </div>
+</section>
+
+<section class="buy" id="comprar">
+  <div class="narrow">
+    <h2>Comece hoje o seu recomeço</h2>
+    <p class="price-old-wrap" id="oldWrap" hidden>de <span class="price-old">R$ <span id="priceOld">47</span></span> por</p>
+    <div class="big"><small>R$</small><span id="price">27</span></div>
+    <p>Pagamento por Pix ou cartão. Acesso imediato ao PDF.</p>
+    <p style="margin-top:26px"><a class="btn" data-cta href="#comprar">Quero começar agora</a></p>
+    <div class="guarantee">
+      <strong>Garantia de 7 dias.</strong> Se achar que não é para você, peça o reembolso em até 7 dias após a compra. Compras pela internet já dão esse direito por lei (Código de Defesa do Consumidor), e eu cumpro sem burocracia.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="narrow">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Preciso de academia ou equipamento?</summary><p>Não. Só de um copo d’água, roupa confortável e vontade de tentar.</p></details>
+    <details><summary>Preciso estar em forma?</summary><p>Não. As missões são leves e pensadas para qualquer ritmo. Se você tem alguma condição de saúde ou dúvida sobre atividade física, converse com seu médico antes de começar.</p></details>
+    <details><summary>Posso imprimir?</summary><p>Pode. O PDF foi feito para imprimir ou para preencher no tablet ou no celular.</p></details>
+    <details><summary>E se eu perder um dia?</summary><p>Retome no dia seguinte. Hábito não é perfeição, é retorno.</p></details>
+    <details><summary>Isso vai me rejuvenescer, emagrecer ou curar alguma coisa?</summary><p>Não. O guia não promete resultado de saúde ou estético. Ele propõe hábitos pequenos, atitude e autocuidado.</p></details>
+    <details><summary>A Zu é uma pessoa real?</summary><p>Não. É uma personagem criada com IA, e isso está avisado em todos os vídeos.</p></details>
+    <details><summary>Como recebo o produto?</summary><p>Logo depois da confirmação do pagamento, por e-mail, com o link de acesso à área de membros, onde você baixa o PDF.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="narrow">
+    <p class="lead">Você não precisa mudar de vida hoje. Precisa começar por um copo d’água.</p>
+    <a class="btn" data-cta href="#comprar">Quero recomeçar com a Zu</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Este material é um guia de hábitos, inspiração e autocuidado, de uso pessoal. Não substitui consulta, diagnóstico ou tratamento por profissionais de saúde e não garante resultados. A personagem Zu é fictícia e criada com inteligência artificial. © 2026 Recomeço da Zu. Proibida a revenda ou a redistribuição sem autorização.</p>
+    <p>Suporte: <a href="mailto:carmemluciadesousa951@gmail.com">carmemluciadesousa951@gmail.com</a></p>
+  </div>
+</footer>
+
+<div class="bar">
+  <span>Recomeço da Zu<b id="barPrice">R$ 27</b></span>
+  <a class="btn" data-cta href="#comprar">Quero começar</a>
+</div>
+
+<script>
+/* ============ CONFIGURAÇÃO: edite só aqui ============ */
+var CONFIG = {
+  checkoutUrl: "https://pay.kiwify.com.br/k4EiHMz", // link de checkout da Hotmart, Kiwify, Mercado Pago etc.
+  preco: "27",                                   // preço atual, só o número
+  precoDe: ""                                    // preço "de" (deixe vazio se não houver; só use se for real)
+};
+/* ===================================================== */
+(function () {
+  var pronto = CONFIG.checkoutUrl.indexOf("http") === 0;
+  document.getElementById("price").textContent = CONFIG.preco;
+  document.getElementById("barPrice").textContent = "R$ " + CONFIG.preco;
+  if (CONFIG.precoDe) {
+    document.getElementById("priceOld").textContent = CONFIG.precoDe;
+    document.getElementById("oldWrap").hidden = false;
+  }
+  var links = document.querySelectorAll("[data-cta]");
+  for (var i = 0; i < links.length; i++) {
+    if (pronto) {
+      links[i].href = CONFIG.checkoutUrl;
+    } else {
+      links[i].addEventListener("click", function (e) {
+        e.preventDefault();
+        alert("Falta configurar o link de pagamento: edite CONFIG.checkoutUrl no final do arquivo index.html.");
+      });
+    }
+  }
+})();
+</script>
+</body>
+</html>
